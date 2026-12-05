@@ -1,5 +1,5 @@
-django==3.0.3
-djangorestframework==3.11.0
-Pillow==7.0.0
-geopy==1.21.0
+django==5.2.17
+djangorestframework==3.18.2
+Pillow==13.0.0
+geopy==2.5.0
 psycopg2==2.8.4
